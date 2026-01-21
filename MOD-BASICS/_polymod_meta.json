@@ -1,0 +1,21 @@
+{
+  "title": "Cómo construir un mod",
+  "description": "Cómo debes hacer un mod de v-slice, explicado en varios pasos",
+  "contributors": [
+    {
+      "name": "Ari Love",
+      "role": "Main Leader, Coder."
+    },
+    {
+      "name": "EfnerMC",
+      "role": "Coder"
+    },
+    {
+      "name": "Crystal Studios",
+      "role": "My Studio"
+    }
+  ],
+  "api_version": "0.8.0",
+  "mod_version": "2.1.0",
+  "license": "Apache-2.0"
+}
